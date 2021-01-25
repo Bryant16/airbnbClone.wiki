@@ -16,3 +16,7 @@
 * Logged in users can leave reviews for spots they've stayed at 
 * Logged in users can also delete their own reviews 
 
+### ~ Stretch Goals ~
+* Owners can give reviews to guests
+* Uploading images
+* The ability to add your own school to a list of schools
