@@ -7,7 +7,7 @@
 * Users can see details about the spot including the price, availability, address, and pictures  
 ## 3. Form to create a booking with a specific spot
 * Logged in users will have to fill out a form in order to book dates for a listed spot 
-* Once a spot is booked by a user is will be unavailable for those dates for other users 
+* Once a spot is booked by a user it will be unavailable for those dates for other users 
 ## 4. Search spots by availability or location
 * Users can search spots by location and/or availability 
 * This feature will utilize the Google Maps API 
