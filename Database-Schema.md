@@ -3,5 +3,5 @@
 # Stretch Goals:
 
 ## Schools Table
-id
-school_name
+* id
+* school_name
