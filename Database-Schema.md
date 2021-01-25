@@ -5,3 +5,6 @@
 ## Schools Table
 * id
 * school_name
+* logo
+* longitude
+* latitude
