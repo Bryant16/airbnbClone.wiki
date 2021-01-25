@@ -1,1 +1,1 @@
-.
+![(https://raw.githubusercontent.com/Bryant16/airbnbClone/main/schema.png)]
